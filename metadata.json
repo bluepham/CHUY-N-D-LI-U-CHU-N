@@ -1,0 +1,5 @@
+{
+  "name": "Student Data Normalizer",
+  "description": "An application to upload student data from Excel/CSV files and normalize address fields based on predefined Vietnamese administrative unit rules.",
+  "requestFramePermissions": []
+}
